@@ -25,3 +25,6 @@ venv/
 .pytest_cache/
 .ipynb_checkpoints/
 *.egg-info/
+
+# Local copies of papers (only the list, BibTeX and fetch script are tracked)
+Bibliography/pdfs/

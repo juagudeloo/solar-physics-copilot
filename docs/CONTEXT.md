@@ -24,7 +24,7 @@ the main PhD session in `Doctorado/`. Details live in the repos named below; thi
 
 | Repo (under `Doctorado/`) | What it is |
 |---|---|
-| `sdo-paper-to-observation/` | 4-stage CLI: find papers (ADS/SciX, 503 A&A papers 2010-2024 in a SQLite DB), extract solar figures, LLM metadata (Qwen3-8B), re-query the SDO/VSO submap. HEK event location and OpenCV template matching were Julio Flórez's part and are **not** in this repo. Has its own `CLAUDE.md`. |
+| `sdo-paper-to-observation/` | 4-stage CLI: find papers (ADS/SciX, 503 A&A papers 2010-2024 in a SQLite DB), extract solar figures, LLM metadata (Qwen3-8B), re-query the SDO/VSO submap. HEK event location and OpenCV template matching (Julio Flórez) live only on the unmerged remote branch `iss3`. Has its own `CLAUDE.md`. |
 | `vision-language-model-surya/` | Prototype VLM: frozen Surya encoder, crop tokens of the region and pool to 256, trainable MLP projector (1280 to 4096, ~22M params), frozen Qwen3-8B (bf16, gradient checkpointing). Captions come from fixed templates over the NOAA catalog. |
 | `suvi-sdo-generalization/` | Side project with an external SUVI collaborator. Lower priority. **Stays a separate repo.** |
 
@@ -85,7 +85,6 @@ truth; the pipeline's `sdo_query.py` fails to import with sunpy >= 7 (fixed on t
 - Notion roadmap re-base: a proposal exists in the main session but **nothing was written to
   Notion**; it must be adjusted to "data first" before applying. Planned `PHD` unique-ID prefix
   for Jira-like ticket names.
-- Pending email to Julio asking for his matching notebooks/repo link (not drafted).
 
 ## 5. Authoritative sources
 

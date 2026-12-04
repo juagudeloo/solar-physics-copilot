@@ -1,0 +1,32 @@
+bibcode,short_name,section,pdf_url
+2026RAA....26i5007S,JW-VL,1 prior work,https://arxiv.org/pdf/2603.28504
+2024AdSpR..73.3270B,DeepSDO captioning,1 prior work,
+2025arXiv250408583Z,AstroLLaVA,1 prior work,https://arxiv.org/pdf/2504.08583
+2026arXiv260819192W,JW-SSD,1 prior work,https://arxiv.org/pdf/2608.19192
+2026arXiv260819195M,JW-FD,1 prior work,https://arxiv.org/pdf/2608.19195
+2025cvpr.conf...91D,Molmo and PixMo,2 recipes,https://arxiv.org/pdf/2409.17146
+2024arXiv240708303L,DenseFusion-1M,2 recipes,https://arxiv.org/pdf/2407.08303
+2024arXiv240607502P,Image Textualization,2 recipes,https://arxiv.org/pdf/2406.07502
+2024arXiv240616860T,Cambrian-1,2 recipes,https://arxiv.org/pdf/2406.16860
+2024arXiv240202544M,LHRS-Bot,2 recipes,https://arxiv.org/pdf/2402.02544
+2024cvpr.conf.2629K,GeoChat,2 recipes,https://arxiv.org/pdf/2311.15826
+2023arXiv230408485L,LLaVA,2 recipes,https://arxiv.org/pdf/2304.08485
+2024cvpr.conf.2484L,LLaVA-1.5,2 recipes,https://arxiv.org/pdf/2310.03744
+2023arXiv230600890L,LLaVA-Med,2 recipes,https://arxiv.org/pdf/2306.00890
+2023arXiv231112793C,ShareGPT4V,2 recipes,https://arxiv.org/pdf/2311.12793
+2021arXiv211011624H,SciCap,3 paper captions,https://arxiv.org/pdf/2110.11624
+2024arXiv240300231L,Multimodal ArXiv,3 paper captions,https://arxiv.org/pdf/2403.00231
+2024arXiv240308851M,PAPERCLIP,3 paper captions,https://arxiv.org/pdf/2403.08851
+2026arXiv260424589R,AstroVLBench,4 evaluation,https://arxiv.org/pdf/2604.24589
+2025arXiv251000063S,AstroMMBench,4 evaluation,https://arxiv.org/pdf/2510.00063
+2026ApJ..1005..170K,AION-Search,4 evaluation,https://arxiv.org/pdf/2512.11982
+1927JASA...22..209W,Wilson score interval,4 evaluation,
+1998AmSta..52..119A,Agresti and Coull,4 evaluation,
+1990SoPh..125..251M,McIntosh classification,5 domain sources,https://articles.adsabs.harvard.edu/pdf/1990SoPh..125..251M
+2012SoPh..275...67H,HEK,5 domain sources,https://arxiv.org/pdf/1008.1291
+2025arXiv250814112R,Surya,5 domain sources,https://arxiv.org/pdf/2508.14112
+2024arXiv241205271C,InternVL 2.5,6 triage model,https://arxiv.org/pdf/2412.05271
+2025arXiv250213923B,Qwen2.5-VL,6 triage model,https://arxiv.org/pdf/2502.13923
+2012SoPh..275....3P,SDO,cite only,
+2012SoPh..275...17L,AIA,cite only,
+2012SoPh..275..207S,HMI,cite only,
