@@ -1,0 +1,46 @@
+bibcode,year,first_author,title,short_name,section,pdf_url
+2026RAA....26i5007S,2026,"Shao, M.",JW-VL: A Vision-language Model for Solar Physics,JW-VL,1 prior work,https://arxiv.org/pdf/2603.28504
+2024AdSpR..73.3270B,2024,"Baek, J.H.",Deep learning-based solar image captioning,DeepSDO captioning,1 prior work,
+2025arXiv250408583Z,2025,"Zaman, S.",AstroLLaVA: towards the unification of astronomical data and natural language,AstroLLaVA,1 prior work,https://arxiv.org/pdf/2504.08583
+2026arXiv260819192W,2026,"Wang, H.",JW-SSD: A Multimodal Benchmark Dataset for Fine-Grained Sunspot Classification,JW-SSD,1 prior work,https://arxiv.org/pdf/2608.19192
+2026arXiv260819195M,2026,"Shao, M.",JW-FD_V2: A 15-Year Multimodal Dataset for Solar Flare Forecasting,JW-FD,1 prior work,https://arxiv.org/pdf/2608.19195
+2025cvpr.conf...91D,2025,"Deitke, M.",Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models,Molmo and PixMo,2 recipes,https://arxiv.org/pdf/2409.17146
+2024arXiv240708303L,2024,"Li, X.",DenseFusion-1M: Merging Vision Experts for Comprehensive Multimodal Perception,DenseFusion-1M,2 recipes,https://arxiv.org/pdf/2407.08303
+2024arXiv240607502P,2024,"Pi, R.",Image Textualization: An Automatic Framework for Creating Accurate and Detailed Image Descriptions,Image Textualization,2 recipes,https://arxiv.org/pdf/2406.07502
+2024arXiv240616860T,2024,"Tong, S.","Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs",Cambrian-1,2 recipes,https://arxiv.org/pdf/2406.16860
+2024arXiv240202544M,2024,"Muhtar, D.",LHRS-Bot: Empowering Remote Sensing with VGI-Enhanced Large Multimodal Language Model,LHRS-Bot,2 recipes,https://arxiv.org/pdf/2402.02544
+2024cvpr.conf.2629K,2024,"Kuckreja, K.",GeoChat:Grounded Large Vision-Language Model for Remote Sensing,GeoChat,2 recipes,https://arxiv.org/pdf/2311.15826
+2023arXiv230408485L,2023,"Liu, H.",Visual Instruction Tuning,LLaVA,2 recipes,https://arxiv.org/pdf/2304.08485
+2024cvpr.conf.2484L,2024,"Liu, H.",Improved Baselines with Visual Instruction Tuning,LLaVA-1.5,2 recipes,https://arxiv.org/pdf/2310.03744
+2023arXiv230600890L,2023,"Li, C.",LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day,LLaVA-Med,2 recipes,https://arxiv.org/pdf/2306.00890
+2023arXiv231112793C,2023,"Chen, L.",ShareGPT4V: Improving Large Multi-Modal Models with Better Captions,ShareGPT4V,2 recipes,https://arxiv.org/pdf/2311.12793
+2021arXiv211011624H,2021,"Hsu, T.Y.",SciCap: Generating Captions for Scientific Figures,SciCap,3 paper captions,https://arxiv.org/pdf/2110.11624
+2024arXiv240300231L,2024,"Li, L.",Multimodal ArXiv: A Dataset for Improving Scientific Comprehension of Large Vision-Language Models,Multimodal ArXiv,3 paper captions,https://arxiv.org/pdf/2403.00231
+2024arXiv240308851M,2024,"Mishra-Sharma, S.",PAPERCLIP: Associating Astronomical Observations and Natural Language with Multi-Modal Models,PAPERCLIP,3 paper captions,https://arxiv.org/pdf/2403.08851
+2026arXiv260424589R,2026,"Ren, W.",A systematic evaluation of vision-language models for observational astronomical reasoning tasks,AstroVLBench,4 evaluation,https://arxiv.org/pdf/2604.24589
+2025arXiv251000063S,2025,"Shi, J.",AstroMMBench: A Benchmark for Evaluating Multimodal Large Language Models Capabilities in Astronomy,AstroMMBench,4 evaluation,https://arxiv.org/pdf/2510.00063
+2026ApJ..1005..170K,2026,"Koblischke, N.",Semantic Search for 100M+ Galaxy Images Using AI-generated Captions,AION-Search,4 evaluation,https://arxiv.org/pdf/2512.11982
+1927JASA...22..209W,1927,"Wilson, E.B.","Probable Inference, the Law of Succession, and Statistical Inference",Wilson score interval,4 evaluation,
+1998AmSta..52..119A,1998,"Agresti, A.","Approximate is Better than ""Exact"" for Interval Estimation of Binomial Proportions",Agresti and Coull,4 evaluation,
+1990SoPh..125..251M,1990,"McIntosh, P.S.",The Classification of Sunspot Groups,McIntosh classification,5 domain sources,https://articles.adsabs.harvard.edu/pdf/1990SoPh..125..251M
+2012SoPh..275...67H,2012,"Hurlburt, N.",Heliophysics Event Knowledgebase for the Solar Dynamics Observatory (SDO) and Beyond,HEK,5 domain sources,https://arxiv.org/pdf/1008.1291
+2025arXiv250814112R,2025,"Roy, S.",Surya: Foundation Model for Heliophysics,Surya,5 domain sources,https://arxiv.org/pdf/2508.14112
+2024arXiv241205271C,2024,"Chen, Z.","Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling",InternVL 2.5,6 triage model,https://arxiv.org/pdf/2412.05271
+2025arXiv250213923B,2025,"Bai, S.",Qwen2.5-VL Technical Report,Qwen2.5-VL,6 triage model,https://arxiv.org/pdf/2502.13923
+2012SoPh..275....3P,2012,"Pesnell, W.D.",The Solar Dynamics Observatory (SDO),SDO,cite only,
+2012SoPh..275...17L,2012,"Lemen, J.R.",The Atmospheric Imaging Assembly (AIA) on the Solar Dynamics Observatory (SDO),AIA,cite only,
+2012SoPh..275..207S,2012,"Scherrer, P.H.",The Helioseismic and Magnetic Imager (HMI) Investigation for the Solar Dynamics Observatory (SDO),HMI,cite only,
+2025IGRSM..13c.276W,2025,"Weng, X.","Vision-Language Modeling Meets Remote Sensing: Models, datasets, and perspectives",Weng survey,7 library complements,https://arxiv.org/pdf/2505.14361
+2023arXiv231212856W,2023,"Wang, Z.",SkyScript: A Large and Semantically Diverse Vision-Language Dataset for Remote Sensing,SkyScript,7 library complements,https://arxiv.org/pdf/2312.12856
+2024arXiv240320213P,2024,"Pang, C.",VHM: Versatile and Honest Vision Language Model for Remote Sensing Image Analysis,VHM (VersaD),7 library complements,https://arxiv.org/pdf/2403.20213
+2025JPRS..224..272H,2025,"Hu, Y.",RSGPT: A remote sensing vision language model and benchmark,RSGPT (RSICap),7 library complements,https://arxiv.org/pdf/2307.15266
+2025ESSD...17.1245Y,2025,"Yuan, Z.",Chatearthnet: A Global-Scale Image-Text Dataset Empowering Vision-Language Geo-Foundation Models,ChatEarthNet,7 library complements,https://arxiv.org/pdf/2402.11325
+2025JPRS..226..146G,2025,"Ge, J.",RSTeller: Scaling up visual language modeling in remote sensing with rich linguistic semantics from openly available data and large language models,RSTeller,7 library complements,https://arxiv.org/pdf/2408.14744
+2017NatSD...470096K,2017,"Kucuk, A.",A large-scale solar dynamics observatory image dataset for computer vision applications,LSDO (HEK-labelled SDO),7 library complements,https://www.nature.com/articles/sdata201796.pdf
+2026arXiv260300699S,2026,"Shao, W.",Deep learning-based astronomical multimodal data fusion: A comprehensive review,Astro multimodal review,7 library complements,https://arxiv.org/pdf/2603.00699
+2024arXiv241202527T,2024,The Multimodal Universe Collaboration,The Multimodal Universe: Enabling Large-Scale Machine Learning with 100TB of Astronomical Scientific Data,Multimodal Universe,7 library complements,https://arxiv.org/pdf/2412.02527
+2021arXiv210300020R,2021,"Radford, A.",Learning Transferable Visual Models From Natural Language Supervision,CLIP,8 foundations (owner's library),https://arxiv.org/pdf/2103.00020
+2018arXiv180703748V,2018,"van den Oord, A.",Representation Learning with Contrastive Predictive Coding,CPC (InfoNCE),8 foundations (owner's library),https://arxiv.org/pdf/1807.03748
+2020arXiv201011929D,2020,"Dosovitskiy, A.",An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,ViT,8 foundations (owner's library),https://arxiv.org/pdf/2010.11929
+2024ITPAM..46.5625Z,2024,"Zhang, J.",Vision-Language Models for Vision Tasks: A Survey,VLM survey,8 foundations (owner's library),https://arxiv.org/pdf/2304.00685
+2024IGRSM..12b..32L,2024,"Li, X.",Vision-Language Models in Remote Sensing: Current progress and future trends,RS VLM survey 2024,8 foundations (owner's library),https://arxiv.org/pdf/2305.05726

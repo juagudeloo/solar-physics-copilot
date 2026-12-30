@@ -10,10 +10,9 @@ better data comes first, and a small VLM prototype is tested early on whatever v
 | `vlm/` | Frozen Surya encoder + trainable projector + frozen LLM | Empty until the first small verified batch exists |
 | `agent/` | Audits the pipeline's output through its CLI and a versioned schema | Placeholder; no imports from other folders |
 | `contracts/` | Versioned JSON schemas shared by all folders (sample, provenance, validation report) | Placeholder |
-| `docs/` | Context, decisions, CI notes | Active |
+| `docs/` | CI notes | Active |
 
 Each code folder has its own `tests/`. Tests are designed together with the owner before the code
-they check (see `docs/decisions.md`).
+they check.
 
-Everything at runtime uses open-source models only. See `docs/CONTEXT.md` for the full context and
-`docs/CI.md` for what the CI checks.
+Everything at runtime uses open-source models only. See `docs/CI.md` for what the CI checks.
